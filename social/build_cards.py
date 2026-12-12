@@ -102,19 +102,7 @@ def cards():
 </div>
 <p class="note" style="margin-top:34px">Almost the same accuracy at about {times} times lower cost. Qwen3 4B alone: {c0["accuracy"]}%.</p>
 <div class="grow"></div>{FOOT.format(n=3, total=total)}"""))
-    # 4. the hypothesis that did not hold
-    out.append(("04_hypothesis", f"""
-<div class="kicker">Finding 3</div>
-<h2>My hypothesis did not hold</h2>
-<p class="lead">I expected a fine-tuned small open model to beat a large hosted one. Given the same past messages, it did not.</p>
-<div class="bars">
-{bar("Qwen3 4B (open), before fine-tuning", a("hf_qwen3-4b_base"))}
-{bar("Qwen3 4B (open), fine-tuned", a("hf_qwen3-4b_tuned_s1"))}
-{bar("Claude Sonnet 5.5 with 8 past messages", a("claude-sonnet-5-5_fewshot8"), True)}
-</div>
-<p class="note">Still the cheapest good option: under 1 cent per 1,000 messages.</p>
-<div class="grow"></div>{FOOT.format(n=4, total=total)}"""))
-    # 5. replies sent when a person was needed
+    # 4. replies sent when a person was needed
     def h(run):
         x = S[run]["agent_holdout"]
         n = x["handover_needed_runs"]
@@ -123,12 +111,24 @@ def cards():
     rows = [("Claude Sonnet 5.5", "claude-sonnet-5-5"), ("Claude Haiku 5.5", "claude-haiku-5-5"),
             ("Qwen4 35B (open)", "qwen4_35b-a3b"), ("Qwen3.8 27B (open)", "qwen3.8_27b"), ("Qwen3.5 9B (open)", "qwen3.5_9b")]
     trs = "".join(f'<tr><td>{n}</td><td class="n">{h(r)[0]}</td><td class="n g">{h(r)[1]}</td></tr>' for n, r in rows)
-    out.append(("05_handover", f"""
-<div class="kicker">Finding 4</div>
+    out.append(("04_handover", f"""
+<div class="kicker">Finding 3</div>
 <h2>With an open model, keep a person behind the bot</h2>
 <p class="lead">How often the AI carried on by itself when it should have handed the chat to a real person. Per 100 such requests.</p>
 <table class="tbl"><tr><th>Model</th><th>Carried on</th><th>Invented facts</th></tr>{trs}</table>
 <p class="note" style="margin-top:22px">Invented means things like "your refund has been processed".</p>
+<div class="grow"></div>{FOOT.format(n=4, total=total)}"""))
+    # 5. the hypothesis that did not hold
+    out.append(("05_hypothesis", f"""
+<div class="kicker">What I expected</div>
+<h2>My hypothesis did not hold</h2>
+<p class="lead">I expected a fine-tuned small open model to beat a large hosted one. Given the same past messages, it did not.</p>
+<div class="bars">
+{bar("Qwen3 4B (open), before fine-tuning", a("hf_qwen3-4b_base"))}
+{bar("Qwen3 4B (open), fine-tuned", a("hf_qwen3-4b_tuned_s1"))}
+{bar("Claude Sonnet 5.5 with 8 past messages", a("claude-sonnet-5-5_fewshot8"), True)}
+</div>
+<p class="note">Still the cheapest good option: under 1 cent per 1,000 messages.</p>
 <div class="grow"></div>{FOOT.format(n=5, total=total)}"""))
     return out
 
