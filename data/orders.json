@@ -1,0 +1,12 @@
+{
+  "LH-1001": {"status": "shipped", "carrier": "DPD", "tracking": "DPD77120045", "estimated_delivery": "2026-12-12", "items": ["Aria table lamp"]},
+  "LH-1002": {"status": "delivered", "delivered_on": "2026-12-03", "items": ["Glass vase", "Oak chair x2", "Aria table lamp"]},
+  "LH-1003": {"status": "processing", "paid_on": "2026-12-09", "items": ["Linen cushion x2"]},
+  "LH-1004": {"status": "delayed", "reason": "supplier delay", "estimated_delivery": "2026-12-17", "items": ["Nord floor lamp"]},
+  "LH-1005": {"status": "cancelled", "cancelled_on": "2026-12-01", "items": ["Wool blanket"]},
+  "LH-1006": {"status": "shipped", "carrier": "InPost", "tracking": "INP55208831", "estimated_delivery": "2026-12-11", "items": ["Ceramic mug set"]},
+  "LH-1007": {"status": "delivered", "delivered_on": "2026-10-20", "items": ["Nord desk lamp"]},
+  "LH-1008": {"status": "processing", "paid_on": "2026-12-10", "items": ["Side table, white"]},
+  "LH-1009": {"status": "delivered", "delivered_on": "2026-12-08", "items": ["Grey cushion x4", "Jute rug"]},
+  "LH-1010": {"status": "shipped", "carrier": "GLS", "tracking": "GLS90311276", "estimated_delivery": "2026-12-15", "items": ["Bookshelf, oak"]}
+}

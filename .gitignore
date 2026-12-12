@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+results/run.log
+results/page_preview.jpg
+data/public/
+results/server/
+results/page_preview.png
+results/chart_preview.png
+results/page_full.png
+results/agent_preview.png
+social/post_draft.md

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<rect width="980" height="560" fill="#fff"/>
+<line x1="70" y1="490.0" x2="950" y2="490.0" stroke="#e6ebf1"/><text x="60" y="494.0" text-anchor="end" fill="#5b6676">50%</text>
+<line x1="70" y1="398.0" x2="950" y2="398.0" stroke="#e6ebf1"/><text x="60" y="402.0" text-anchor="end" fill="#5b6676">60%</text>
+<line x1="70" y1="306.0" x2="950" y2="306.0" stroke="#e6ebf1"/><text x="60" y="310.0" text-anchor="end" fill="#5b6676">70%</text>
+<line x1="70" y1="214.0" x2="950" y2="214.0" stroke="#e6ebf1"/><text x="60" y="218.0" text-anchor="end" fill="#5b6676">80%</text>
+<line x1="70" y1="122.0" x2="950" y2="122.0" stroke="#e6ebf1"/><text x="60" y="126.0" text-anchor="end" fill="#5b6676">90%</text>
+<line x1="70" y1="30.0" x2="950" y2="30.0" stroke="#e6ebf1"/><text x="60" y="34.0" text-anchor="end" fill="#5b6676">100%</text>
+<line x1="165.4" y1="30" x2="165.4" y2="490" stroke="#e6ebf1"/><text x="165.4" y="510" text-anchor="middle" fill="#5b6676">$0.01</text>
+<line x1="316.5" y1="30" x2="316.5" y2="490" stroke="#e6ebf1"/><text x="316.5" y="510" text-anchor="middle" fill="#5b6676">$0.03</text>
+<line x1="482.1" y1="30" x2="482.1" y2="490" stroke="#e6ebf1"/><text x="482.1" y="510" text-anchor="middle" fill="#5b6676">$0.1</text>
+<line x1="633.2" y1="30" x2="633.2" y2="490" stroke="#e6ebf1"/><text x="633.2" y="510" text-anchor="middle" fill="#5b6676">$0.3</text>
+<line x1="798.9" y1="30" x2="798.9" y2="490" stroke="#e6ebf1"/><text x="798.9" y="510" text-anchor="middle" fill="#5b6676">$1</text>
+<line x1="950.0" y1="30" x2="950.0" y2="490" stroke="#e6ebf1"/><text x="950.0" y="510" text-anchor="middle" fill="#5b6676">$3</text>
+<text x="510.0" y="538" text-anchor="middle" fill="#1b2330" font-size="14">Cost per 1,000 messages, USD (each step is about 3 times more)</text>
+<text transform="translate(18 260.0) rotate(-90)" text-anchor="middle" fill="#1b2330" font-size="14">Correct topic, Banking77</text>
+<polyline points="150.9,132.1 381.7,113.7 463.4,103.6 514.4,93.5 551.5,90.7 604.8,87.0 672.9,85.2 766.8,85.2" fill="none" stroke="#12806a" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="551.5" cy="90.7" r="6" fill="#fff" stroke="#12806a" stroke-width="2.5"/><text x="547.5" y="68.7" text-anchor="middle" fill="#12806a" font-weight="600">Qwen3 4B + Sonnet 5.5 for 20%</text>
+<circle cx="869.4" cy="79.7" r="6" fill="#12806a"/><text x="859.4" y="71.7" text-anchor="end" fill="#1b2330">Opus 5.5 + examples</text>
+<circle cx="765.2" cy="85.2" r="6" fill="#12806a"/><text x="755.2" y="101.2" text-anchor="end" fill="#1b2330">Sonnet 5.5 + examples</text>
+<circle cx="391.4" cy="93.5" r="6" fill="#12806a"/><text x="381.4" y="85.5" text-anchor="end" fill="#1b2330">Haiku 5.5 + examples</text>
+<circle cx="616.9" cy="101.8" r="6" fill="#12806a"/><text x="626.9" y="117.8" text-anchor="start" fill="#1b2330">Qwen3.8 27B + examples</text>
+<circle cx="467.9" cy="112.8" r="6" fill="#12806a"/><text x="477.9" y="126.8" text-anchor="start" fill="#1b2330">Qwen3.5 9B + examples</text>
+<circle cx="150.9" cy="132.1" r="6" fill="#c9772b"/><text x="144.9" y="120.1" text-anchor="middle" fill="#1b2330">Qwen3 4B fine-tuned</text>
+<circle cx="204.6" cy="133.0" r="6" fill="#c9772b"/><text x="210.6" y="151.0" text-anchor="middle" fill="#1b2330">Qwen3 8B fine-tuned</text>
+<circle cx="596.2" cy="180.0" r="6" fill="#7a8798"/><text x="606.2" y="184.0" text-anchor="start" fill="#1b2330">Sonnet 5.5</text>
+<circle cx="308.9" cy="214.9" r="6" fill="#7a8798"/><text x="298.9" y="208.9" text-anchor="end" fill="#1b2330">Haiku 5.5</text>
+<circle cx="533.3" cy="225.0" r="6" fill="#7a8798"/><text x="543.3" y="229.0" text-anchor="start" fill="#1b2330">Qwen3.8 27B</text>
+<circle cx="503.9" cy="264.6" r="6" fill="#7a8798"/><text x="513.9" y="268.6" text-anchor="start" fill="#1b2330">Gemma 4 12B</text>
+<circle cx="441.2" cy="279.3" r="6" fill="#7a8798"/><text x="445.2" y="299.3" text-anchor="middle" fill="#1b2330">Qwen4 35B</text>
+<circle cx="377.7" cy="295.0" r="6" fill="#7a8798"/><text x="367.7" y="289.0" text-anchor="end" fill="#1b2330">Qwen3.5 9B</text>
+<circle cx="217.4" cy="306.9" r="6" fill="#7a8798"/><text x="207.4" y="300.9" text-anchor="end" fill="#1b2330">Gemma 4 E4B</text>
+<circle cx="304.0" cy="318.9" r="6" fill="#7a8798"/><text x="294.0" y="332.9" text-anchor="end" fill="#1b2330">Qwen3 14B</text>
+<circle cx="334.1" cy="346.5" r="6" fill="#7a8798"/><text x="344.1" y="358.5" text-anchor="start" fill="#1b2330">Qwen3 8B</text>
+<circle cx="143.0" cy="391.6" r="6" fill="#7a8798"/><text x="141.0" y="411.6" text-anchor="middle" fill="#1b2330">Qwen3 4B, untrained</text>
+<circle cx="281.7" cy="450.4" r="6" fill="#7a8798"/><text x="291.7" y="454.4" text-anchor="start" fill="#1b2330">Mistral Nemo 12B</text>
+<circle cx="700" cy="426" r="5" fill="#12806a"/><text x="712" y="430" fill="#1b2330">8 similar past messages in the request</text>
+<circle cx="700" cy="446" r="5" fill="#c9772b"/><text x="712" y="450" fill="#1b2330">fine-tuned on public train data</text>
+<circle cx="700" cy="466" r="5" fill="#7a8798"/><text x="712" y="470" fill="#1b2330">topic list only</text>
+</svg>

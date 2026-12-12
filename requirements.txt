@@ -1,0 +1,6 @@
+# Scoring, analysis and the report need only the Python standard library.
+# Open models run through Ollama (https://ollama.com), no Python package needed.
+scikit-learn      # bench/baseline_tfidf.py, bench/build_fewshot.py
+torch             # bench/finetune.py, bench/eval_hf.py
+transformers
+peft
