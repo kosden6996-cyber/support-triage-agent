@@ -47,7 +47,7 @@ p.lead{font-size:36px;line-height:1.35;color:#c5cedb;margin-top:30px}
 .duo .stat em{display:block;font-style:normal;font-size:30px;color:#fff;margin-top:16px;font-weight:600}
 .tbl{margin-top:28px;font-size:32px;width:100%;border-collapse:collapse}
 .tbl td{padding:8px 0;border-bottom:1px solid #24324b;color:#c5cedb}
-.tbl td.n{text-align:right;font-weight:700;font-size:40px;color:#fff;width:200px}
+.tbl td.n{text-align:right;font-weight:700;font-size:40px;color:#fff;width:230px}
 .tbl td.g{color:#35c2a1}.tbl th{text-align:right;font-size:24px;color:#8794a6;font-weight:400;padding-bottom:6px}
 .tbl th:first-child{text-align:left}
 .big{font-size:190px;font-weight:700;color:#35c2a1;line-height:1;margin-top:40px;letter-spacing:-4px}
