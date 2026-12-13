@@ -97,7 +97,7 @@ Three training runs of Qwen3 4B with different random seeds, same data and setti
 | CLINC150 | 92.2 | 92.1 | 91.7 | 0.5 points |
 <!-- /table:seeds -->
 
-Training took about 12 minutes per run on one rented GPU and produced a 137 MB adapter.
+Training took about 12 minutes per run on one rented GPU and produced a 137 MB adapter. The seed 1 adapter is published on Hugging Face: [kosden6996/qwen3-4b-support-intent-lora](https://huggingface.co/kosden6996/qwen3-4b-support-intent-lora).
 
 ## Small model first, large model for the hard part
 
